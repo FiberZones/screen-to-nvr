@@ -17,3 +17,7 @@ Windows 10, 11 or Windows Server, on the same network as the recorder.
 
 ## Download and guide
 https://fiberzones.com/screen-to-nvr/
+
+## Video tutorial
+Arabic video with English subtitles:
+https://youtu.be/hKn1Ugv1s2w
